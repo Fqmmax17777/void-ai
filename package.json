@@ -1,0 +1,12 @@
+{
+  "name": "void-ai",
+  "version": "1.0.0",
+  "description": "Projeto inicial da VOID AI",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  }
+}
